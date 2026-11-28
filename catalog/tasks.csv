@@ -1,0 +1,383 @@
+task_id,week,phase,tier,source,title,url,level,estimated_minutes
+HR-01,1,0,main,HR,Hello World! in C,https://www.hackerrank.com/challenges/hello-world-c/problem,5 б.,10–25
+HR-02,1,0,main,HR,Playing With Characters,https://www.hackerrank.com/challenges/playing-with-characters/problem,5 б.,10–25
+HR-03,1,0,main,HR,Sum and Difference of Two Numbers,https://www.hackerrank.com/challenges/sum-numbers-c/problem,5 б.,10–25
+PE-001,1,0,main,PE,Multiples of 3 or 5,https://projecteuler.net/problem=1,L1,15–30
+KR-1-1,2,1,main,KR,Скомпілювати hello; перевірити діагностику після навмисного вилучення частин програми.,,—,15–40
+KR-1-2,2,1,main,KR,Дослідити обробку незнайомої escape-послідовності компілятором.,,—,15–40
+KR-1-3,2,1,main,KR,Додати заголовки до температурної таблиці.,,—,15–40
+KR-1-4,2,1,main,KR,Побудувати таблицю перетворення Celsius → Fahrenheit.,,—,15–40
+KR-1-5,2,1,main,KR,Вивести температурну таблицю у зворотному порядку.,,—,15–40
+KR-1-8,2,1,main,KR,"Підрахувати пробіли, табуляції та переходи рядка.",,—,15–40
+KR-1-9,2,1,main,KR,Звести кожну послідовність пробілів до одного пробілу.,,—,15–40
+HR-04,2,1,main,HR,Conditional Statements in C,https://www.hackerrank.com/challenges/conditional-statements-in-c/problem,10 б.,10–25
+HR-05,2,1,main,HR,For Loop in C,https://www.hackerrank.com/challenges/for-loop-in-c/problem,10 б.,10–25
+PE-002,2,1,main,PE,Even Fibonacci Numbers,https://projecteuler.net/problem=2,L1,15–30
+PE-006,2,1,main,PE,Sum Square Difference,https://projecteuler.net/problem=6,L1,15–30
+PE-009,2,1,main,PE,Special Pythagorean Triplet,https://projecteuler.net/problem=9,L2,30–60
+PE-028,2,1,main,PE,Number Spiral Diagonals,https://projecteuler.net/problem=28,L2,30–60
+CS-1083,2,1,main,CS,Missing Number,https://cses.fi/problemset/task/1083/,—,20–45
+CS-1071,2,1,main,CS,Number Spiral,https://cses.fi/problemset/task/1071/,—,20–45
+KR-2-1,3,1,main,KR,Визначити діапазони базових типів; звірити з заголовками стандарту.,,—,15–40
+KR-2-3,3,1,main,KR,Перетворити шістнадцятковий рядок на ціле число.,,—,15–40
+KR-2-4,3,1,main,KR,"Видалити із першого рядка символи, наявні у другому.",,—,15–40
+KR-2-5,3,1,main,KR,Знайти першу позицію будь-якого символу з другого рядка.,,—,15–40
+KR-2-6,3,1,main,KR,Замінити задану групу бітів; решту зберегти.,,—,15–40
+KR-2-7,3,1,main,KR,Інвертувати задану групу бітів.,,—,15–40
+KR-2-9,3,1,main,KR,Реалізувати ефективніший підрахунок одиничних бітів.,,—,15–40
+HR-06,3,1,main,HR,Sum of Digits,https://www.hackerrank.com/challenges/sum-of-digits-of-a-five-digit-number/problem,15 б.,10–25
+HR-07,3,1,main,HR,Bitwise Operators,https://www.hackerrank.com/challenges/bitwise-operators-in-c/problem,15 б.,10–25
+PE-003,3,1,main,PE,Largest Prime Factor,https://projecteuler.net/problem=3,L2,30–60
+PE-004,3,1,main,PE,Largest Palindrome Product,https://projecteuler.net/problem=4,L2,30–60
+PE-030,3,1,main,PE,Digit Fifth Powers,https://projecteuler.net/problem=30,L2,30–60
+CS-1617,3,1,main,CS,Bit Strings,https://cses.fi/problemset/task/1617/,—,20–45
+KR-1-15,4,1,main,KR,Винести перетворення температури в окрему функцію.,,—,15–40
+KR-3-4,4,1,main,KR,Виправити перетворення числа в рядок для мінімального signed значення.,,—,15–40
+KR-3-5,4,1,main,KR,Реалізувати перетворення цілого числа в задану основу.,,—,15–40
+KR-4-12,4,1,main,KR,Рекурсивно перетворити число на рядок.,,—,15–40
+KR-4-13,4,1,main,KR,Рекурсивно реверсувати рядок.,,—,15–40
+HR-08,4,1,main,HR,Printing Pattern Using Loops,https://www.hackerrank.com/challenges/printing-pattern-2/problem,30 б.,10–25
+HR-09,4,1,main,HR,Functions in C,https://www.hackerrank.com/challenges/functions-in-c/problem,10 б.,10–25
+HR-10,4,1,main,HR,Calculate the Nth term,https://www.hackerrank.com/challenges/recursion-in-c/problem,15 б.,10–25
+PE-005,4,1,main,PE,Smallest Multiple,https://projecteuler.net/problem=5,L2,30–60
+PE-007,4,1,main,PE,10 001st Prime,https://projecteuler.net/problem=7,L2,30–60
+PE-012,4,1,main,PE,Highly Divisible Triangular Number,https://projecteuler.net/problem=12,L3,45–100
+PE-014,4,1,main,PE,Longest Collatz Sequence,https://projecteuler.net/problem=14,L2,30–60
+CS-1068,4,1,main,CS,Weird Algorithm,https://cses.fi/problemset/task/1068/,—,20–45
+CS-1618,4,1,main,CS,Trailing Zeros,https://cses.fi/problemset/task/1618/,—,20–45
+KR-1-11,5,1,main,KR,Скласти тестові випадки для лічильника слів і знайти можливі помилки.,,—,15–40
+KR-1-12,5,1,main,KR,Вивести кожне слово в окремому рядку.,,—,15–40
+KR-1-13,5,1,main,KR,Побудувати гістограму довжин слів.,,—,15–40
+KR-1-14,5,1,main,KR,Побудувати гістограму частот символів.,,—,15–40
+KR-1-16,5,1,main,KR,"Коректно врахувати довжину рядків, які перевищують буфер.",,—,15–40
+KR-1-18,5,1,main,KR,Прибрати кінцеві пробіли й табуляції; не виводити порожні рядки.,,—,15–40
+KR-1-19,5,1,main,KR,Реверсувати рядок окремою функцією та застосувати до введення.,,—,15–40
+KR-5-3,5,1,main,KR,Реалізувати конкатенацію рядків із вказівниками.,,—,15–40
+KR-5-4,5,1,main,KR,"Перевірити, чи другий рядок є суфіксом першого.",,—,15–40
+HR-11,5,1,main,HR,Pointers in C,https://www.hackerrank.com/challenges/pointer-in-c/problem,10 б.,15–35
+HR-12,5,1,main,HR,1D Arrays in C,https://www.hackerrank.com/challenges/1d-arrays-in-c/problem,10 б.,15–35
+HR-13,5,1,main,HR,Array Reversal,https://www.hackerrank.com/challenges/array-reversal/problem,20 б.,15–35
+PE-008,5,1,main,PE,Largest Product in a Series,https://projecteuler.net/problem=8,L2,30–60
+PE-010,5,1,main,PE,Summation of Primes,https://projecteuler.net/problem=10,L3,45–100
+PE-011,5,1,main,PE,Largest Product in a Grid,https://projecteuler.net/problem=11,L2,30–60
+CS-1069,5,1,main,CS,Repetitions,https://cses.fi/problemset/task/1069/,—,20–45
+CS-1094,5,1,main,CS,Increasing Array,https://cses.fi/problemset/task/1094/,—,20–45
+KR-4-1,6,1,main,KR,Знайти позицію останнього входження підрядка.,,—,15–40
+KR-5-5,6,1,main,KR,"Реалізувати обмежені операції копіювання, конкатенації та порівняння.",,—,15–40
+KR-5-6,6,1,main,KR,Переписати вибрані попередні функції із застосуванням вказівників.,,—,15–40
+HR-14,6,1,main,HR,Printing Tokens,https://www.hackerrank.com/challenges/printing-tokens-/problem,20 б.,15–35
+HR-15,6,1,main,HR,Digit Frequency,https://www.hackerrank.com/challenges/frequency-of-digits-1/problem,25 б.,15–35
+PE-013,6,1,main,PE,Large Sum,https://projecteuler.net/problem=13,L2,30–60
+PE-016,6,1,main,PE,Power Digit Sum,https://projecteuler.net/problem=16,L3,45–100
+PE-020,6,1,main,PE,Factorial Digit Sum,https://projecteuler.net/problem=20,L2,30–60
+CS-1070,6,1,main,CS,Permutations,https://cses.fi/problemset/task/1070/,—,20–45
+CS-1072,6,1,main,CS,Two Knights,https://cses.fi/problemset/task/1072/,—,20–45
+HR-16,7,1,main,HR,Students Marks Sum,https://www.hackerrank.com/challenges/students-marks-sum/problem,20 б.,15–35
+PE-022,7,1,main,PE,Names Scores,https://projecteuler.net/problem=22,L3,45–100
+PE-025,7,1,main,PE,1000-digit Fibonacci Number,https://projecteuler.net/problem=25,L3,45–100
+CS-1754,7,1,main,CS,Coin Piles,https://cses.fi/problemset/task/1754/,—,20–45
+CT-1.6,8,2,main,CT,String Compression — Стиснути повторювані символи за правилами задачі.,,—,30–60
+CT-1.7,8,2,main,CT,Rotate Matrix — Повернути квадратну матрицю на 90°.,,—,30–60
+CT-1.8,8,2,main,CT,Zero Matrix — Обнулити відповідні рядки та стовпці матриці.,,—,30–60
+CT-1.9,8,2,main,CT,String Rotation — Перевірити циклічне зміщення рядків.,,—,30–60
+PE-017,8,2,main,PE,Number Letter Counts,https://projecteuler.net/problem=17,L2,30–60
+PE-019,8,2,main,PE,Counting Sundays,https://projecteuler.net/problem=19,L2,30–60
+PE-040,8,2,main,PE,Champernowne's Constant,https://projecteuler.net/problem=40,L3,45–100
+PE-027,8,2,main,PE,Quadratic Primes,https://projecteuler.net/problem=27,L3,45–100
+CS-2216,8,2,main,CS,Collecting Numbers,https://cses.fi/problemset/task/2216/,—,30–65
+LC-344,8,2,main,LC,Reverse String,https://leetcode.com/problems/reverse-string/,Easy,15–35
+CF-4A,8,2,main,CF,Watermelon,https://codeforces.com/problemset/problem/4/A,800,15–30
+CF-231A,8,2,main,CF,Team,https://codeforces.com/problemset/problem/231/A,800,15–30
+CF-71A,8,2,main,CF,Way Too Long Words,https://codeforces.com/problemset/problem/71/A,800,15–30
+CF-266A,8,2,main,CF,Stones on the Table,https://codeforces.com/problemset/problem/266/A,800,15–30
+CF-263A,8,2,main,CF,Beautiful Matrix,https://codeforces.com/problemset/problem/263/A,800,15–30
+CT-1.5,9,2,main,CT,One Away — Перевірити відстань в одну операцію редагування.,,—,30–60
+CT-10.1,9,2,main,CT,Sorted Merge — Злити відсортовані масиви.,,—,30–60
+CT-10.3,9,2,main,CT,Search in Rotated Array — Знайти ключ у циклічно зміщеному масиві.,,—,30–60
+PE-036,9,2,main,PE,Double-base Palindromes,https://projecteuler.net/problem=36,L2,30–60
+PE-039,9,2,main,PE,Integer Right Triangles,https://projecteuler.net/problem=39,L3,45–100
+CS-1074,9,2,main,CS,Stick Lengths,https://cses.fi/problemset/task/1074/,—,30–65
+CS-1084,9,2,main,CS,Apartments,https://cses.fi/problemset/task/1084/,—,30–65
+LC-704,9,2,main,LC,Binary Search,https://leetcode.com/problems/binary-search/,Easy,15–35
+LC-35,9,2,main,LC,Search Insert Position,https://leetcode.com/problems/search-insert-position/,Easy,15–35
+LC-125,9,2,main,LC,Valid Palindrome,https://leetcode.com/problems/valid-palindrome/,Easy,15–35
+LC-26,9,2,main,LC,Remove Duplicates from Sorted Array,https://leetcode.com/problems/remove-duplicates-from-sorted-array/,Easy,15–35
+LC-283,9,2,main,LC,Move Zeroes,https://leetcode.com/problems/move-zeroes/,Easy,15–35
+LC-88,9,2,main,LC,Merge Sorted Array,https://leetcode.com/problems/merge-sorted-array/,Easy,15–35
+CF-339A,9,2,main,CF,Helpful Maths,https://codeforces.com/problemset/problem/339/A,800,15–30
+CF-112A,9,2,main,CF,Petya and Strings,https://codeforces.com/problemset/problem/112/A,800,15–30
+CT-1.1,10,2,main,CT,Is Unique — Перевірити унікальність символів рядка.,,—,30–60
+CT-1.2,10,2,main,CT,"Check Permutation — Визначити, чи є рядки перестановками один одного.",,—,30–60
+CT-1.4,10,2,main,CT,Palindrome Permutation — Перевірити можливість побудови паліндрома з перестановки символів.,,—,30–60
+CT-10.8,10,2,main,CT,Find Duplicates — Виявити дублікати за обмеженої пам’яті.,,—,30–60
+PE-032,10,2,main,PE,Pandigital Products,https://projecteuler.net/problem=32,L3,45–100
+PE-038,10,2,main,PE,Pandigital Multiples,https://projecteuler.net/problem=38,L3,45–100
+CS-1755,10,2,main,CS,Palindrome Reorder,https://cses.fi/problemset/task/1755/,—,30–65
+CS-1621,10,2,main,CS,Distinct Numbers,https://cses.fi/problemset/task/1621/,—,30–65
+CS-1640,10,2,main,CS,Sum of Two Values,https://cses.fi/problemset/task/1640/,—,30–65
+LC-1,10,2,main,LC,Two Sum,https://leetcode.com/problems/two-sum/,Easy,15–35
+LC-217,10,2,main,LC,Contains Duplicate,https://leetcode.com/problems/contains-duplicate/,Easy,15–35
+LC-242,10,2,main,LC,Valid Anagram,https://leetcode.com/problems/valid-anagram/,Easy,15–35
+CF-236A,10,2,main,CF,Boy or Girl,https://codeforces.com/problemset/problem/236/A,800,15–30
+CT-2.1,11,2,main,CT,Remove Dups — Вилучити дублікати з невідсортованого списку.,,—,30–60
+CT-2.2,11,2,main,CT,Return Kth to Last — Знайти k-й вузол від кінця.,,—,30–60
+CT-2.3,11,2,main,CT,Delete Middle Node — Видалити внутрішній вузол за обмеженим доступом.,,—,30–60
+CT-2.4,11,2,main,CT,Partition — Розділити список відносно заданого значення.,,—,30–60
+CT-2.5,11,2,main,CT,"Sum Lists — Додати числа, представлені списками цифр.",,—,30–60
+CT-2.6,11,2,main,CT,Palindrome — Перевірити список на паліндромність.,,—,30–60
+CT-2.7,11,2,main,CT,Intersection — Знайти спільний вузол двох списків за адресою.,,—,30–60
+CT-2.8,11,2,main,CT,Loop Detection — Знайти початок циклу в списку.,,—,30–60
+PE-026,11,2,main,PE,Reciprocal Cycles,https://projecteuler.net/problem=26,L3,45–100
+PE-034,11,2,main,PE,Digit Factorials,https://projecteuler.net/problem=34,L2,30–60
+LC-206,11,2,main,LC,Reverse Linked List,https://leetcode.com/problems/reverse-linked-list/,Easy,15–35
+LC-21,11,2,main,LC,Merge Two Sorted Lists,https://leetcode.com/problems/merge-two-sorted-lists/,Easy,15–35
+LC-141,11,2,main,LC,Linked List Cycle,https://leetcode.com/problems/linked-list-cycle/,Easy,15–35
+LC-160,11,2,main,LC,Intersection of Two Linked Lists,https://leetcode.com/problems/intersection-of-two-linked-lists/,Easy,15–35
+LC-234,11,2,main,LC,Palindrome Linked List,https://leetcode.com/problems/palindrome-linked-list/,Easy,15–35
+CT-3.2,12,2,main,CT,Stack Min — Стек з операцією мінімуму.,,—,30–60
+CT-3.3,12,2,main,CT,Stack of Plates — Набір стеків з обмеженням місткості.,,—,30–60
+CT-3.4,12,2,main,CT,Queue via Stacks — Реалізація черги за допомогою стеків.,,—,30–60
+CT-3.5,12,2,main,CT,Sort Stack — Впорядкувати стек з дозволеними операціями.,,—,30–60
+PE-021,12,2,main,PE,Amicable Numbers,https://projecteuler.net/problem=21,L2,30–60
+PE-023,12,2,main,PE,Non-abundant Sums,https://projecteuler.net/problem=23,L3,45–100
+CS-2162,12,2,main,CS,Josephus Problem I,https://cses.fi/problemset/task/2162/,—,30–65
+CS-1645,12,2,main,CS,Nearest Smaller Values,https://cses.fi/problemset/task/1645/,—,30–65
+CS-1073,12,2,main,CS,Towers,https://cses.fi/problemset/task/1073/,—,30–65
+CS-1090,12,2,main,CS,Ferris Wheel,https://cses.fi/problemset/task/1090/,—,30–65
+LC-20,12,2,main,LC,Valid Parentheses,https://leetcode.com/problems/valid-parentheses/,Easy,15–35
+LC-232,12,2,main,LC,Implement Queue using Stacks,https://leetcode.com/problems/implement-queue-using-stacks/,Easy,15–35
+CF-158A,12,2,main,CF,Next Round,https://codeforces.com/problemset/problem/158/A,800,15–30
+CT-4.2,13,2,main,CT,Minimal Tree — Побудувати BST мінімальної висоти з упорядкованих даних.,,—,30–60
+CT-4.3,13,2,main,CT,List of Depths — Сформувати списки вузлів за рівнями дерева.,,—,30–60
+CT-4.4,13,2,main,CT,Check Balanced — Перевірити баланс висот дерева.,,—,30–60
+CT-4.5,13,2,main,CT,Validate BST — Перевірити інваріант BST.,,—,30–60
+PE-024,13,2,main,PE,Lexicographic Permutations,https://projecteuler.net/problem=24,L3,45–100
+PE-033,13,2,main,PE,Digit Cancelling Fractions,https://projecteuler.net/problem=33,L2,30–60
+PE-035,13,2,main,PE,Circular Primes,https://projecteuler.net/problem=35,L3,45–100
+CS-1713,13,2,main,CS,Counting Divisors,https://cses.fi/problemset/task/1713/,—,30–65
+LC-104,13,2,main,LC,Maximum Depth of Binary Tree,https://leetcode.com/problems/maximum-depth-of-binary-tree/,Easy,15–35
+LC-226,13,2,main,LC,Invert Binary Tree,https://leetcode.com/problems/invert-binary-tree/,Easy,15–35
+LC-108,13,2,main,LC,Convert Sorted Array to BST,https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/,Easy,15–35
+CF-50A,13,2,main,CF,Domino Piling,https://codeforces.com/problemset/problem/50/A,800,15–30
+CT-4.1,14,2,main,CT,Route Between Nodes — Перевірити існування маршруту між вершинами.,,—,30–60
+PE-042,14,2,main,PE,Coded Triangle Numbers,https://projecteuler.net/problem=42,L2,30–60
+PE-048,14,2,main,PE,Self Powers,https://projecteuler.net/problem=48,L3,45–100
+PE-029,14,2,main,PE,Distinct Powers,https://projecteuler.net/problem=29,L3,45–100
+PE-052,14,2,main,PE,Permuted Multiples,https://projecteuler.net/problem=52,L3,45–100
+PE-037,14,2,main,PE,Truncatable Primes,https://projecteuler.net/problem=37,L3,45–100
+CS-1192,14,2,main,CS,Counting Rooms,https://cses.fi/problemset/task/1192/,—,30–65
+CS-1667,14,2,main,CS,Message Route,https://cses.fi/problemset/task/1667/,—,30–65
+CS-1666,14,2,main,CS,Building Roads,https://cses.fi/problemset/task/1666/,—,30–65
+CS-1668,14,2,main,CS,Building Teams,https://cses.fi/problemset/task/1668/,—,30–65
+CT-5.1,15,3,main,CT,Insertion — Вставити біти одного числа в заданий діапазон іншого.,,—,40–90
+CT-5.3,15,3,main,CT,Flip Bit to Win — Знайти максимальну серію одиниць після дозволеної зміни біта.,,—,40–90
+CT-5.6,15,3,main,CT,"Conversion — Порахувати біти, що відрізняються.",,—,40–90
+CT-5.7,15,3,main,CT,Pairwise Swap — Поміняти сусідні пари бітів.,,—,40–90
+CT-16.5,15,3,main,CT,Factorial Zeros — Порахувати кінцеві нулі факторіала.,,—,40–90
+PE-046,15,3,main,PE,Goldbach's Other Conjecture,https://projecteuler.net/problem=46,L3,45–100
+PE-047,15,3,main,PE,Distinct Primes Factors,https://projecteuler.net/problem=47,L3,45–100
+PE-058,15,3,main,PE,Spiral Primes,https://projecteuler.net/problem=58,L3,45–100
+PE-059,15,3,main,PE,XOR Decryption,https://projecteuler.net/problem=59,L3,45–100
+LC-191,15,3,main,LC,Number of 1 Bits,https://leetcode.com/problems/number-of-1-bits/,Easy,15–35
+LC-136,15,3,main,LC,Single Number,https://leetcode.com/problems/single-number/,Easy,15–35
+LC-338,15,3,main,LC,Counting Bits,https://leetcode.com/problems/counting-bits/,Easy,15–35
+LC-461,15,3,main,LC,Hamming Distance,https://leetcode.com/problems/hamming-distance/,Easy,15–35
+CF-122A,15,3,main,CF,Lucky Division,https://codeforces.com/problemset/problem/122/A,1000,25–50
+CF-133A,15,3,main,CF,HQ9+,https://codeforces.com/problemset/problem/133/A,900,15–30
+CT-8.3,16,3,main,CT,"Magic Index — Знайти індекс, рівний значенню елемента.",,—,40–90
+CT-10.4,16,3,main,CT,"Sorted Search, No Size — Знайти ключ у структурі без відомої довжини.",,—,40–90
+CT-10.5,16,3,main,CT,Sparse Search — Пошук у відсортованих рядках із порожніми позиціями.,,—,40–90
+CT-10.9,16,3,main,CT,Sorted Matrix Search — Знайти елемент у впорядкованій матриці.,,—,40–90
+PE-044,16,3,main,PE,Pentagon Numbers,https://projecteuler.net/problem=44,L3,45–100
+PE-045,16,3,main,PE,"Triangular, Pentagonal, and Hexagonal",https://projecteuler.net/problem=45,L3,45–100
+CS-1620,16,3,main,CS,Factory Machines,https://cses.fi/problemset/task/1620/,—,40–80
+CS-1619,16,3,main,CS,Restaurant Customers,https://cses.fi/problemset/task/1619/,—,40–80
+LC-33,16,3,main,LC,Search in Rotated Sorted Array,https://leetcode.com/problems/search-in-rotated-sorted-array/,Medium,30–65
+LC-153,16,3,main,LC,Find Minimum in Rotated Sorted Array,https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/,Medium,30–65
+LC-48,16,3,main,LC,Rotate Image,https://leetcode.com/problems/rotate-image/,Medium,30–65
+LC-73,16,3,main,LC,Set Matrix Zeroes,https://leetcode.com/problems/set-matrix-zeroes/,Medium,30–65
+CF-706B,16,3,main,CF,Interesting Drink,https://codeforces.com/problemset/problem/706/B,1100,25–50
+CF-474A,16,3,main,CF,Keyboard,https://codeforces.com/problemset/problem/474/A,900,15–30
+CT-10.2,17,3,main,CT,Group Anagrams — Згрупувати анаграми.,,—,40–90
+PE-049,17,3,main,PE,Prime Permutations,https://projecteuler.net/problem=49,L3,45–100
+PE-055,17,3,main,PE,Lychrel Numbers,https://projecteuler.net/problem=55,L3,45–100
+PE-056,17,3,main,PE,Powerful Digit Sum,https://projecteuler.net/problem=56,L3,45–100
+PE-057,17,3,main,PE,Square Root Convergents,https://projecteuler.net/problem=57,L4,90–180
+PE-063,17,3,main,PE,Powerful Digit Counts,https://projecteuler.net/problem=63,L3,45–100
+CS-1095,17,3,main,CS,Exponentiation,https://cses.fi/problemset/task/1095/,—,40–80
+LC-49,17,3,main,LC,Group Anagrams,https://leetcode.com/problems/group-anagrams/,Medium,30–65
+CF-313A,17,3,main,CF,Ilya and Bank Account,https://codeforces.com/problemset/problem/313/A,900,15–30
+CF-118A,17,3,main,CF,String Task,https://codeforces.com/problemset/problem/118/A,1000,25–50
+CT-16.17,18,3,main,CT,Contiguous Sequence — Знайти максимальну суму неперервного відрізка.,,—,40–90
+PE-050,18,3,main,PE,Consecutive Prime Sum,https://projecteuler.net/problem=50,L4,90–180
+CS-1629,18,3,main,CS,Movie Festival,https://cses.fi/problemset/task/1629/,—,40–80
+CS-2183,18,3,main,CS,Missing Coin Sum,https://cses.fi/problemset/task/2183/,—,40–80
+CS-1141,18,3,main,CS,Playlist,https://cses.fi/problemset/task/1141/,—,40–80
+CS-1660,18,3,main,CS,Subarray Sums I,https://cses.fi/problemset/task/1660/,—,40–80
+CS-1661,18,3,main,CS,Subarray Sums II,https://cses.fi/problemset/task/1661/,—,40–80
+LC-3,18,3,main,LC,Longest Substring Without Repeating Characters,https://leetcode.com/problems/longest-substring-without-repeating-characters/,Medium,30–65
+LC-167,18,3,main,LC,Two Sum II,https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/,Medium,30–65
+CF-160A,18,3,main,CF,Twins,https://codeforces.com/problemset/problem/160/A,900,15–30
+CF-230A,18,3,main,CF,Dragons,https://codeforces.com/problemset/problem/230/A,1000,25–50
+CF-466A,18,3,main,CF,Cheap Travel,https://codeforces.com/problemset/problem/466/A,1000,25–50
+CF-158B,18,3,main,CF,Taxi,https://codeforces.com/problemset/problem/158/B,1100,25–50
+CT-8.4,19,3,main,CT,Power Set — Згенерувати всі підмножини.,,—,40–90
+CT-8.7,19,3,main,CT,Permutations without Dups — Згенерувати перестановки без повторів символів.,,—,40–90
+CT-8.8,19,3,main,CT,Permutations with Dups — Згенерувати унікальні перестановки за наявності повторів.,,—,40–90
+CT-8.9,19,3,main,CT,Parens — Згенерувати коректні дужкові послідовності.,,—,40–90
+CT-8.12,19,3,main,CT,Eight Queens — Розмістити ферзів без конфліктів.,,—,40–90
+PE-041,19,3,main,PE,Pandigital Prime,https://projecteuler.net/problem=41,L3,45–100
+PE-043,19,3,main,PE,Sub-string Divisibility,https://projecteuler.net/problem=43,L4,90–180
+CS-1622,19,3,main,CS,Creating Strings,https://cses.fi/problemset/task/1622/,—,40–80
+CS-1623,19,3,main,CS,Apple Division,https://cses.fi/problemset/task/1623/,—,40–80
+CS-1624,19,3,main,CS,Chessboard and Queens,https://cses.fi/problemset/task/1624/,—,40–80
+LC-46,19,3,main,LC,Permutations,https://leetcode.com/problems/permutations/,Medium,30–65
+LC-47,19,3,main,LC,Permutations II,https://leetcode.com/problems/permutations-ii/,Medium,30–65
+LC-22,19,3,main,LC,Generate Parentheses,https://leetcode.com/problems/generate-parentheses/,Medium,30–65
+CT-8.1,20,3,main,CT,Triple Step — Порахувати способи підйому зі встановленими розмірами кроку.,,—,40–90
+PE-074,20,3,main,PE,Digit Factorial Chains,https://projecteuler.net/problem=74,L4,90–180
+PE-092,20,3,main,PE,Square Digit Chains,https://projecteuler.net/problem=92,L3,45–100
+PE-015,20,3,main,PE,Lattice Paths,https://projecteuler.net/problem=15,L3,45–100
+CS-1633,20,3,main,CS,Dice Combinations,https://cses.fi/problemset/task/1633/,—,40–80
+CS-1637,20,3,main,CS,Removing Digits,https://cses.fi/problemset/task/1637/,—,40–80
+LC-70,20,3,main,LC,Climbing Stairs,https://leetcode.com/problems/climbing-stairs/,Easy,15–35
+CF-580A,20,3,main,CF,Kefa and First Steps,https://codeforces.com/problemset/problem/580/A,900,15–30
+CF-96A,20,3,main,CF,Football,https://codeforces.com/problemset/problem/96/A,900,15–30
+CT-8.2,21,3,main,CT,Robot in a Grid — Знайти шлях у сітці з перешкодами.,,—,40–90
+CT-8.10,21,3,main,CT,Paint Fill — Заповнити зв’язну область зображення.,,—,40–90
+PE-018,21,3,main,PE,Maximum Path Sum I,https://projecteuler.net/problem=18,L3,45–100
+PE-067,21,3,main,PE,Maximum Path Sum II,https://projecteuler.net/problem=67,L3,45–100
+PE-081,21,3,main,PE,Path Sum: Two Ways,https://projecteuler.net/problem=81,L3,45–100
+CS-1638,21,3,main,CS,Grid Paths I,https://cses.fi/problemset/task/1638/,—,40–80
+CS-1158,21,3,main,CS,Book Shop,https://cses.fi/problemset/task/1158/,—,40–80
+CS-1634,21,3,main,CS,Minimizing Coins,https://cses.fi/problemset/task/1634/,—,40–80
+LC-198,21,3,main,LC,House Robber,https://leetcode.com/problems/house-robber/,Medium,30–65
+LC-733,21,3,main,LC,Flood Fill,https://leetcode.com/problems/flood-fill/,Easy,15–35
+CT-8.11,22,3,main,CT,Coins — Порахувати комбінації монет.,,—,40–90
+PE-031,22,3,main,PE,Coin Sums,https://projecteuler.net/problem=31,L3,45–100
+PE-076,22,3,main,PE,Counting Summations,https://projecteuler.net/problem=76,L3,45–100
+PE-077,22,3,main,PE,Prime Summations,https://projecteuler.net/problem=77,L4,90–180
+PE-053,22,3,main,PE,Combinatoric Selections,https://projecteuler.net/problem=53,L3,45–100
+CS-1635,22,3,main,CS,Coin Combinations I,https://cses.fi/problemset/task/1635/,—,40–80
+CS-1636,22,3,main,CS,Coin Combinations II,https://cses.fi/problemset/task/1636/,—,40–80
+CS-1643,22,3,main,CS,Maximum Subarray Sum,https://cses.fi/problemset/task/1643/,—,40–80
+LC-518,22,3,main,LC,Coin Change II,https://leetcode.com/problems/coin-change-ii/,Medium,30–65
+CT-4.7,23,3,main,CT,Build Order — Знайти порядок виконання залежних робіт.,,—,40–90
+CT-4.8,23,3,main,CT,First Common Ancestor — Знайти першого спільного предка.,,—,40–90
+PE-079,23,3,main,PE,Passcode Derivation,https://projecteuler.net/problem=79,L4,90–180
+CS-1679,23,3,main,CS,Course Schedule,https://cses.fi/problemset/task/1679/,—,40–80
+LC-102,23,3,main,LC,Binary Tree Level Order Traversal,https://leetcode.com/problems/binary-tree-level-order-traversal/,Medium,30–65
+LC-78,23,3,main,LC,Subsets,https://leetcode.com/problems/subsets/,Medium,30–65
+CF-337A,23,3,main,CF,Puzzles,https://codeforces.com/problemset/problem/337/A,900,15–30
+CF-363B,23,3,main,CF,Fence,https://codeforces.com/problemset/problem/363/B,1100,25–50
+CF-451A,23,3,main,CF,Game With Sticks,https://codeforces.com/problemset/problem/451/A,900,15–30
+CT-16.2,24,4,main,CT,Word Frequencies — Підготувати багаторазові запити частоти слів.,,—,45–110
+CT-16.24,24,4,main,CT,Pairs with Sum — Знайти пари із заданою сумою.,,—,45–110
+PE-062,24,4,main,PE,Cubic Permutations,https://projecteuler.net/problem=62,L4,90–180
+PE-089,24,4,main,PE,Roman Numerals,https://projecteuler.net/problem=89,L3,45–100
+CS-1641,24,4,main,CS,Sum of Three Values,https://cses.fi/problemset/task/1641/,—,45–100
+LC-14,24,4,main,LC,Longest Common Prefix,https://leetcode.com/problems/longest-common-prefix/,Easy,15–35
+LC-268,24,4,main,LC,Missing Number,https://leetcode.com/problems/missing-number/,Easy,15–35
+LC-27,24,4,main,LC,Remove Element,https://leetcode.com/problems/remove-element/,Easy,15–35
+LC-169,24,4,main,LC,Majority Element,https://leetcode.com/problems/majority-element/,Easy,15–35
+CF-4C,24,4,main,CF,Registration System,https://codeforces.com/problemset/problem/4/C,1300,35–80
+CF-474B,24,4,main,CF,Worms,https://codeforces.com/problemset/problem/474/B,1200,35–80
+PE-069,25,4,main,PE,Totient Maximum,https://projecteuler.net/problem=69,L4,90–180
+PE-072,25,4,main,PE,Counting Fractions,https://projecteuler.net/problem=72,L4,90–180
+PE-097,25,4,main,PE,Large Non-Mersenne Prime,https://projecteuler.net/problem=97,L4,90–180
+CS-1081,25,4,main,CS,Common Divisors,https://cses.fi/problemset/task/1081/,—,45–100
+LC-9,25,4,main,LC,Palindrome Number,https://leetcode.com/problems/palindrome-number/,Easy,15–35
+LC-67,25,4,main,LC,Add Binary,https://leetcode.com/problems/add-binary/,Easy,15–35
+CF-230B,25,4,main,CF,T-primes,https://codeforces.com/problemset/problem/230/B,1300,35–80
+CF-1360D,25,4,main,CF,Buying Shovels,https://codeforces.com/problemset/problem/1360/D,1300,35–80
+CT-17.10,26,4,main,CT,"Majority Element — Знайти елемент, що становить більшість, якщо існує.",,—,45–110
+PE-054,26,4,main,PE,Poker Hands,https://projecteuler.net/problem=54,L4,90–180
+LC-19,26,4,main,LC,Remove Nth Node From End of List,https://leetcode.com/problems/remove-nth-node-from-end-of-list/,Medium,30–65
+LC-2,26,4,main,LC,Add Two Numbers,https://leetcode.com/problems/add-two-numbers/,Medium,30–65
+LC-86,26,4,main,LC,Partition List,https://leetcode.com/problems/partition-list/,Medium,30–65
+LC-142,26,4,main,LC,Linked List Cycle II,https://leetcode.com/problems/linked-list-cycle-ii/,Medium,30–65
+LC-155,26,4,main,LC,Min Stack,https://leetcode.com/problems/min-stack/,Medium,30–65
+LC-150,26,4,main,LC,Evaluate Reverse Polish Notation,https://leetcode.com/problems/evaluate-reverse-polish-notation/,Medium,30–65
+LC-146,26,4,main,LC,LRU Cache,https://leetcode.com/problems/lru-cache/,Medium,30–65
+CF-1352D,26,4,main,CF,"Alice, Bob and Candies",https://codeforces.com/problemset/problem/1352/D,1300,35–80
+CT-17.14,27,4,main,CT,Smallest K — Знайти k найменших елементів.,,—,45–110
+CT-17.20,27,4,main,CT,Continuous Median — Підтримувати медіану потоку чисел.,,—,45–110
+CS-1164,27,4,main,CS,Room Allocation,https://cses.fi/problemset/task/1164/,—,45–100
+LC-110,27,4,main,LC,Balanced Binary Tree,https://leetcode.com/problems/balanced-binary-tree/,Easy,15–35
+LC-112,27,4,main,LC,Path Sum,https://leetcode.com/problems/path-sum/,Easy,15–35
+LC-100,27,4,main,LC,Same Tree,https://leetcode.com/problems/same-tree/,Easy,15–35
+LC-101,27,4,main,LC,Symmetric Tree,https://leetcode.com/problems/symmetric-tree/,Easy,15–35
+LC-543,27,4,main,LC,Diameter of Binary Tree,https://leetcode.com/problems/diameter-of-binary-tree/,Easy,15–35
+LC-98,27,4,main,LC,Validate Binary Search Tree,https://leetcode.com/problems/validate-binary-search-tree/,Medium,30–65
+LC-236,27,4,main,LC,Lowest Common Ancestor of a Binary Tree,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/,Medium,30–65
+LC-215,27,4,main,LC,Kth Largest Element in an Array,https://leetcode.com/problems/kth-largest-element-in-an-array/,Medium,30–65
+LC-347,27,4,main,LC,Top K Frequent Elements,https://leetcode.com/problems/top-k-frequent-elements/,Medium,30–65
+CT-10.11,28,4,main,CT,Peaks and Valleys — Розташувати числа у чергуванні піків і западин.,,—,45–110
+CT-16.6,28,4,main,CT,Smallest Difference — Знайти мінімальну різницю між елементами двох масивів.,,—,45–110
+PE-085,28,4,main,PE,Counting Rectangles,https://projecteuler.net/problem=85,L3,45–100
+PE-071,28,4,main,PE,Ordered Fractions,https://projecteuler.net/problem=71,L3,45–100
+CS-1085,28,4,main,CS,Array Division,https://cses.fi/problemset/task/1085/,—,45–100
+CS-1630,28,4,main,CS,Tasks and Deadlines,https://cses.fi/problemset/task/1630/,—,45–100
+LC-121,28,4,main,LC,Best Time to Buy and Sell Stock,https://leetcode.com/problems/best-time-to-buy-and-sell-stock/,Easy,15–35
+CF-492B,28,4,main,CF,Vanya and Lanterns,https://codeforces.com/problemset/problem/492/B,1200,35–80
+CF-489B,28,4,main,CF,BerSU Ball,https://codeforces.com/problemset/problem/489/B,1200,35–80
+CF-1343C,28,4,main,CF,Alternating Subsequence,https://codeforces.com/problemset/problem/1343/C,1200,35–80
+CF-1433D,28,4,main,CF,Districts Connection,https://codeforces.com/problemset/problem/1433/D,1200,35–80
+CF-1352C,28,4,main,CF,K-th Not Divisible by n,https://codeforces.com/problemset/problem/1352/C,1200,35–80
+CT-4.12,29,4,main,CT,Paths with Sum — Порахувати шляхи в дереві із заданою сумою.,,—,45–110
+CS-1662,29,4,main,CS,Subarray Divisibility,https://cses.fi/problemset/task/1662/,—,45–100
+LC-437,29,4,main,LC,Path Sum III,https://leetcode.com/problems/path-sum-iii/,Medium,30–65
+LC-560,29,4,main,LC,Subarray Sum Equals K,https://leetcode.com/problems/subarray-sum-equals-k/,Medium,30–65
+LC-209,29,4,main,LC,Minimum Size Subarray Sum,https://leetcode.com/problems/minimum-size-subarray-sum/,Medium,30–65
+LC-53,29,4,main,LC,Maximum Subarray,https://leetcode.com/problems/maximum-subarray/,Medium,30–65
+CF-279B,29,4,main,CF,Books,https://codeforces.com/problemset/problem/279/B,1400,35–80
+CF-433B,29,4,main,CF,Kuriyama Mirai's Stones,https://codeforces.com/problemset/problem/433/B,1200,35–80
+CF-327A,29,4,main,CF,Flipping Game,https://codeforces.com/problemset/problem/327/A,1200,35–80
+CT-16.19,30,4,main,CT,Pond Sizes — Обчислити розміри зв’язних водойм.,,—,45–110
+PE-095,30,4,main,PE,Amicable Chains,https://projecteuler.net/problem=95,L5,150–300
+CS-1193,30,4,main,CS,Labyrinth,https://cses.fi/problemset/task/1193/,—,45–100
+CS-1669,30,4,main,CS,Round Trip,https://cses.fi/problemset/task/1669/,—,45–100
+LC-200,30,4,main,LC,Number of Islands,https://leetcode.com/problems/number-of-islands/,Medium,30–65
+LC-994,30,4,main,LC,Rotting Oranges,https://leetcode.com/problems/rotting-oranges/,Medium,30–65
+LC-207,30,4,main,LC,Course Schedule,https://leetcode.com/problems/course-schedule/,Medium,30–65
+LC-210,30,4,main,LC,Course Schedule II,https://leetcode.com/problems/course-schedule-ii/,Medium,30–65
+CF-520B,30,4,main,CF,Two Buttons,https://codeforces.com/problemset/problem/520/B,1400,35–80
+PE-082,31,4,main,PE,Path Sum: Three Ways,https://projecteuler.net/problem=82,L4,90–180
+PE-083,31,4,main,PE,Path Sum: Four Ways,https://projecteuler.net/problem=83,L4,90–180
+CS-1671,31,4,main,CS,Shortest Routes I,https://cses.fi/problemset/task/1671/,—,45–100
+CS-1672,31,4,main,CS,Shortest Routes II,https://cses.fi/problemset/task/1672/,—,45–100
+CS-1676,31,4,main,CS,Road Construction,https://cses.fi/problemset/task/1676/,—,45–100
+CT-17.16,32,4,main,CT,The Masseuse — Максимізувати суму сумісних записів без сусідніх.,,—,45–110
+CS-1639,32,4,main,CS,Edit Distance,https://cses.fi/problemset/task/1639/,—,45–100
+CS-1745,32,4,main,CS,Money Sums,https://cses.fi/problemset/task/1745/,—,45–100
+CS-1744,32,4,main,CS,Rectangle Cutting,https://cses.fi/problemset/task/1744/,—,45–100
+CS-1145,32,4,main,CS,Increasing Subsequence,https://cses.fi/problemset/task/1145/,—,45–100
+LC-322,32,4,main,LC,Coin Change,https://leetcode.com/problems/coin-change/,Medium,30–65
+LC-300,32,4,main,LC,Longest Increasing Subsequence,https://leetcode.com/problems/longest-increasing-subsequence/,Medium,30–65
+LC-1143,32,4,main,LC,Longest Common Subsequence,https://leetcode.com/problems/longest-common-subsequence/,Medium,30–65
+CF-189A,32,4,main,CF,Cut Ribbon,https://codeforces.com/problemset/problem/189/A,1300,35–80
+PE-087,33,4,main,PE,Prime Power Triples,https://projecteuler.net/problem=87,L4,90–180
+PE-051,33,4,main,PE,Prime Digit Replacements,https://projecteuler.net/problem=51,L4,90–180
+PE-090,33,4,main,PE,Cube Digit Pairs,https://projecteuler.net/problem=90,L4,90–180
+PE-096,33,4,main,PE,Su Doku,https://projecteuler.net/problem=96,L5,150–300
+LC-295,33,4,main,LC,Find Median from Data Stream,https://leetcode.com/problems/find-median-from-data-stream/,Hard,60–120
+PE-060,34,4,extension,PE,Prime Pair Sets,https://projecteuler.net/problem=60,L5,150–300
+PE-061,34,4,extension,PE,Cyclical Figurate Numbers,https://projecteuler.net/problem=61,L5,150–300
+PE-068,34,4,extension,PE,Magic 5-gon Ring,https://projecteuler.net/problem=68,L5,150–300
+PE-064,35,4,extension,PE,Odd Period Square Roots,https://projecteuler.net/problem=64,L4,90–180
+PE-065,35,4,extension,PE,Convergents of e,https://projecteuler.net/problem=65,L4,90–180
+PE-066,35,4,extension,PE,Diophantine Equation,https://projecteuler.net/problem=66,L5,150–300
+PE-094,35,4,extension,PE,Almost Equilateral Triangles,https://projecteuler.net/problem=94,L5,150–300
+PE-070,36,4,extension,PE,Totient Permutation,https://projecteuler.net/problem=70,L4,90–180
+PE-073,36,4,extension,PE,Counting Fractions in a Range,https://projecteuler.net/problem=73,L4,90–180
+PE-078,36,4,extension,PE,Coin Partitions,https://projecteuler.net/problem=78,L5,150–300
+PE-080,36,4,extension,PE,Square Root Digital Expansion,https://projecteuler.net/problem=80,L4,90–180
+PE-099,36,4,extension,PE,Largest Exponential,https://projecteuler.net/problem=99,L3,45–100
+PE-075,37,4,extension,PE,Singular Integer Right Triangles,https://projecteuler.net/problem=75,L4,90–180
+PE-084,37,4,extension,PE,Monopoly Odds,https://projecteuler.net/problem=84,L5,150–300
+PE-086,37,4,extension,PE,Cuboid Route,https://projecteuler.net/problem=86,L4,90–180
+PE-091,37,4,extension,PE,Right Triangles with Integer Coordinates,https://projecteuler.net/problem=91,L4,90–180
+PE-098,38,4,extension,PE,Anagramic Squares,https://projecteuler.net/problem=98,L5,150–300
+PE-100,38,4,extension,PE,Arranged Probability,https://projecteuler.net/problem=100,L5,150–300
+PE-088,38,4,extension,PE,Product-sum Numbers,https://projecteuler.net/problem=88,L5,150–300
+PE-093,38,4,extension,PE,Arithmetic Expressions,https://projecteuler.net/problem=93,L5,150–300

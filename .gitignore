@@ -1,0 +1,11 @@
+*.o
+*.exe
+*.out.tmp
+*.dSYM/
+__pycache__/
+.env
+.env.*
+.build/
+.DS_Store
+
+progress/tasks.tmp

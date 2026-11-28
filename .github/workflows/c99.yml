@@ -1,0 +1,30 @@
+name: C99 verification
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: c99-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - cc: gcc
+            flags: ''
+          - cc: clang
+            flags: --sanitize
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - run: python3 scripts/learn.py validate
+      - run: python3 scripts/learn.py smoke --cc ${{ matrix.cc }} ${{ matrix.flags }}
+      - run: python3 scripts/learn.py test-all --cc ${{ matrix.cc }} ${{ matrix.flags }}
